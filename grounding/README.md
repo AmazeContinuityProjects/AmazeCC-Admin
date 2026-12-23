@@ -35,7 +35,7 @@ The initial handbook is organized around:
 
 - **Start here:** web concepts, local setup, and the request-to-screen path.
 - **Admin portal:** login, permissions, shell/navigation, and data loading.
-- **Admin workspaces:** question bank, GoRobo, transport, and other admin tools.
+- **Admin workspaces:** question bank, transport, and other admin tools.
 - **Engineering:** styling, state, offline behavior, operations, and code map.
 
 ## Publishing path

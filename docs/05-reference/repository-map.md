@@ -12,7 +12,7 @@ description: "A practical directory guide to the Next.js app, admin workspaces, 
 | `src/app/admin/page.tsx` | `/admin`; also renders the admin app |
 | `src/app/upload/page.tsx` | File upload experience |
 | `src/components/custom/Main.tsx` | Admin login, auth restoration, active workspace, and overview stats |
-| `src/components/custom/admin/` | Shared admin shell, system screens, and GoRobo tools |
+| `src/components/custom/admin/` | Shared admin shell and system/workspace screens |
 | `src/components/custom/qbank/` | QBank upload and review UI |
 | `src/components/ui/` | Shared primitives and calendar/dropzone pieces |
 | `src/lib/api.ts` | API base URL, bearer token helper, shared JSON fetcher |

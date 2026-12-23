@@ -7,7 +7,7 @@ description: "A plain-language reference for imports, types, hooks, JSX, async f
 
 This is a repo-specific syntax reference, not a complete JavaScript course.
 Examples use patterns you will find in `Main.tsx`, `AdminLayout.tsx`,
-`AdminLandingPage.tsx`, `api.ts`, and the GoRobo modules.
+`AdminLandingPage.tsx` and `api.ts`.
 
 ## Imports and the `@/` alias
 

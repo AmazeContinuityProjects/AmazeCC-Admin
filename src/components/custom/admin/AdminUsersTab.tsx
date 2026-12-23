@@ -37,7 +37,6 @@ const AVAILABLE_PERMISSIONS = [
   { id: 'qbank', label: 'Q-Bank', description: 'Manage question bank' },
   { id: 'buses', label: 'Bus Database', description: 'Manage bus routes' },
   { id: 'transport', label: 'Transport', description: 'Manage transport routes & rules' },
-  { id: 'gorobo', label: 'GoRoBo', description: 'GoRoBo inventory, billing & wallet' },
   { id: 'clubs', label: 'Clubs', description: 'Manage clubs & representatives' },
   { id: 'cabshare', label: 'Cab Share', description: 'Manage cab-share hubs & trips' },
   { id: 'fresher-resources', label: 'Fresher Resources', description: 'Manage fresher resources' },

@@ -38,8 +38,7 @@ updated when code changes.
 - [Overview data flow](./admin-overview-data-flow.md)
 - [Shared admin UI](./shared-admin-ui.md)
 - [Content workspaces code tour](./content-workspaces-code-tour.md)
-- [GoRobo code tour](./gorobo-code-tour.md)
-- [Operations workspaces code tour](./operations-code-tour.md)
+- [Operations code tour](./operations-code-tour.md)
 - [Workspace module catalog](./workspace-module-catalog.md)
 
 <Columns cols={2}>

@@ -11,7 +11,7 @@ description: "Understand navigation data, role filtering, keyboard shortcuts, re
 
 `'use client'` enables React state and browser event listeners. React provides `useState` and `useEffect`; Lucide provides icon components; AmazeUI provides reusable sidebar parts; local imports provide the theme switcher, command palette, and paper upload modal.
 
-`navGroups` is a nested array of object literals. Each group has a label and items. An item records an `id` (the tab key used by `Main`), a visible label, an icon component, an optional required permission, and sometimes a list of sub-tabs. `requiredPermission: null` means the item is not hidden by this client-side permission filter. GoRobo, transport, user management, faculty directories, and fresher resources each carry permission keys.
+`navGroups` is a nested array of object literals. Each group has a label and items. An item records an `id` (the tab key used by `Main`), a visible label, an icon component, an optional required permission, and sometimes a list of sub-tabs. `requiredPermission: null` means the item is not hidden by this client-side permission filter. Transport, user management, faculty directories, and fresher resources each carry permission keys.
 
 The icon value is a component reference such as `Bus`, not a string. Later, `const Icon = item.icon` assigns it to a capitalized variable so JSX can render `<Icon />`.
 
@@ -54,7 +54,7 @@ The returned JSX is a tree. The outer `<div>` sets page-wide layout classes. The
 
 `{isMobileOpen && (...)}` conditionally renders the dark mobile overlay. Clicking it calls a short arrow function that closes the drawer. `ReusableSidebar` receives `isOpen={!isCollapsed}` and an `onOpenChange` callback that translates the library's open state into the component's collapsed state.
 
-`filteredNavGroups.map` creates one sidebar group per permitted section. The `key` prop gives React a stable identity for each repeated element. Within each group, `group.items.map` creates the item button. The active item test compares `activeTab` to the item's ID and includes a compatibility case for the general GoRobo ID.
+`filteredNavGroups.map` creates one sidebar group per permitted section. The `key` prop gives React a stable identity for each repeated element. Within each group, `group.items.map` creates the item button. The active item test compares `activeTab` to the item's ID.
 
 Clicking an item calls `setActiveTab(item.id)`. If that item has sub-tabs and at least one exists, it selects the first one too. The sub-tab list only renders when the parent is active and the sidebar is expanded. Its active dot is selected with a ternary expression.
 

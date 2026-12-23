@@ -78,7 +78,7 @@ The form's `value` and `onChange` props make the inputs controlled: React state 
 
 Rendering uses early returns. While session restoration is running, the component returns a centered spinner. If no session is active, it returns the sign-in form. Only after those checks does it render `AdminLayout`.
 
-The layout receives state values and setter functions as props. The children are selected by expressions such as `activeTab === 'papers' && <PapersManager />`. The `&&` pattern renders the component only when the condition is true. Several GoRobo tab IDs share one `<GoRoboAdmin>`; a nested conditional maps the selected ID to its `initialTab` prop.
+The layout receives state values and setter functions as props. The children are selected by expressions such as `activeTab === 'papers' && <PapersManager />`. The `&&` pattern renders the component only when the condition is true. The selected tab ID determines which workspace component is mounted.
 
 This is composition: `Main` decides which screen is active, while `AdminLayout` owns the navigation frame and each workspace owns its own data and interaction logic.
 
