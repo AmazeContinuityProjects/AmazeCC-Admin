@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import { Music, Plus, Save, Trash2, RefreshCcw } from "lucide-react";
 import { apiFetch } from "@/lib/api";
-import { Card, Button, Input, Textarea, Switch, SectionHeader, Badge, Alert } from "@/components/custom/admin/AdminUI";
+import { Card, Button, Input, Textarea, Switch, Badge, Alert } from "@/components/custom/admin/AdminUI";
 
 type IntroSongRule = {
   id: string;
