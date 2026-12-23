@@ -117,15 +117,19 @@ export default function IntroSongManager() {
         Configure which intro song plays for which students. The app resolves the first matching song by register number or application number and plays it once per song/user.
       </p>
 
-      {error && <Alert variant="danger">{error}</Alert>}
+      {error && <Alert variant="error">{error}</Alert>}
       {saved && <Alert variant="success">Saved.</Alert>}
 
-      <Switch
-        label="Intro song feature enabled"
-        description="When off, no intro song is returned to clients."
-        checked={config.enabled}
-        onCheckedChange={(v) => setConfig((p) => ({ ...p, enabled: v }))}
-      />
+      <div className="flex items-center justify-between py-2">
+        <div>
+          <p className="text-xs font-semibold text-foreground">Intro song feature enabled</p>
+          <p className="text-[11px] text-muted-foreground">When off, no intro song is returned to clients.</p>
+        </div>
+        <Switch
+          checked={config.enabled}
+          onCheckedChange={(v: boolean) => setConfig((p) => ({ ...p, enabled: v }))}
+        />
+      </div>
 
       <div className="space-y-4">
         {config.songs.map((song, idx) => (
@@ -146,7 +150,12 @@ export default function IntroSongManager() {
               </div>
               <Input label="Start at (seconds)" type="number" min="0" step="1" value={String(song.startSeconds)} onChange={(e: any) => updateSong(idx, { startSeconds: Number(e.target.value || 0) })} />
               <div className="flex items-end">
-                <Switch label="Song enabled" checked={song.enabled} onCheckedChange={(v) => updateSong(idx, { enabled: v })} />
+                <div className="flex items-center justify-between gap-3 py-2 w-full">
+                  <div>
+                    <p className="text-xs font-semibold text-foreground">Song enabled</p>
+                  </div>
+                  <Switch checked={song.enabled} onCheckedChange={(v: boolean) => updateSong(idx, { enabled: v })} />
+                </div>
               </div>
               <div>
                 <label className="block text-xs font-medium text-muted-foreground mb-1">Register numbers (one per line or comma)</label>
