@@ -1,6 +1,6 @@
 ---
 title: "Admin workspaces"
-description: "Map the admin portal's content, operations, GoRobo, and system workspaces to their components and backend responsibilities."
+description: "Map the admin portal's content, operations, and system workspaces to their components and backend responsibilities."
 ---
 
 > **In one line:** each workspace is a focused admin tool rendered inside the shared shell; the shell handles navigation while the workspace owns its task-specific UI and requests.
@@ -14,7 +14,6 @@ for operations ultimately performed by the separate API.
 | Overview | Service counts, queue health, and shortcuts | `AdminLandingPage.tsx` |
 | OCR Queue | Review papers moving through OCR and question approval | `src/components/custom/qbank/AdminQueueTab.tsx` |
 | Papers and Questions | Manage paper records and extracted questions | `PapersManager.tsx`, `QuestionsManager.tsx` |
-| GoRobo | Store inventory, order processing, wallet, bundles, and analytics | `src/components/custom/admin/gorobo/GoRoboAdmin.tsx` |
 | Transport | Manage bus routes and student assignments | `TransportManager.tsx` |
 | System tools | Users, storage, push, clubs, cabshare, logs, and settings | `src/components/custom/admin/` |
 
@@ -29,6 +28,5 @@ contracts.
 ## Pages in this section
 
 - [Question bank and OCR](./question-bank-and-ocr.md)
-- [GoRobo Store](./gorobo-store.md)
 - [Transport and dayscholars](./transport-and-dayscholars.md)
 - [System tools](./system-tools.md)

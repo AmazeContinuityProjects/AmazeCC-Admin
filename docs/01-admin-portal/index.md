@@ -1,6 +1,6 @@
 ---
 title: "Admin portal overview"
-description: "Learn how the dashboard authenticates administrators and organizes its overview, content, GoRobo, and system workspaces."
+description: "Learn how the dashboard authenticates administrators and organizes its overview, content, and system workspaces."
 ---
 
 > **In one line:** the admin portal is a client-side console whose central `Main` component controls login, the selected workspace, and the data each workspace displays.
@@ -11,7 +11,7 @@ The portal has three broad layers:
 2. **Shared shell** in `src/components/custom/admin/AdminLayout.tsx`: sidebar,
    mobile navigation, command palette, theme switcher, and common actions.
 3. **Workspace content**: focused components for papers, OCR, questions,
-   transport, GoRobo, storage, clubs, users, and system operations.
+   transport, storage, clubs, users, and system operations.
 
 ## How the shell selects a screen
 
@@ -32,7 +32,6 @@ backend permission check too.
 |---|---|---|
 | Overview | Counts and operational summary | `AdminLandingPage.tsx` |
 | Content | QBank queue, papers, questions, diagrams, fresher resources, faculty directories | `src/components/custom/admin/` and `qbank/` |
-| GoRobo Store | Inventory, orders, wallet, bundles, analytics | `src/components/custom/admin/gorobo/` |
 | System | Storage, transport, cabshare, push, users, clubs, settings, audit logs | `src/components/custom/admin/` |
 
 The sidebar hides some entries based on role and permission data. Hiding a

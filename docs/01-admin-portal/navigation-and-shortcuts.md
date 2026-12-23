@@ -8,9 +8,8 @@ description: "Find the sidebar groups, mobile navigation behavior, active worksp
 ## Sidebar groups
 
 `src/components/custom/admin/AdminLayout.tsx` defines the navigation list.
-Its current groups are Overview, Content, GoRoBo Store, and System. Some
-entries have nested sub-tabs, such as the QBank queue/courses and the GoRobo
-inventory, orders, wallet, bundles, and analytics views.
+Its current groups are Overview, Content, and System. Some
+entries have nested sub-tabs, such as the QBank queue/courses view.
 
 The layout filters role-protected items before rendering them. On smaller
 screens it uses an overlay and a reduced set of mobile navigation entries.

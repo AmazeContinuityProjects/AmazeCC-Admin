@@ -11,7 +11,7 @@ them to `AdminLayout`. The current role names in the UI are `superadmin` and
 
 ## Permission-filtered navigation
 
-Some menu items have a `requiredPermission`, such as `transport`, `gorobo`, or
+Some menu items have a `requiredPermission`, such as `transport` or
 `manage_users`. Superadmins see those items. Other admins see them only when
 the permission list includes the required value. Faculty directories also
 accept the older alias `faculty-directory` alongside `faculty-directories`.

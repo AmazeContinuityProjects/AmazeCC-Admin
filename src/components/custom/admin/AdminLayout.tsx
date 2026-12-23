@@ -3,8 +3,8 @@ import React, { useState, useEffect } from 'react';
 import { 
   RefreshCcw, User, Users, LayoutGrid, MessageSquare, Bus, ShieldCheck, LogOut, 
   Menu, BarChart3, ChevronDown, FileText, Database, History, 
-  Image, Settings, GraduationCap, Building2, Cpu, Wallet, Boxes, Receipt,
-  Search, Command as CommandIcon, Plus, Bell, Sparkles
+  Image, Settings, GraduationCap, Building2,
+  Search, Command as CommandIcon, Plus, Bell
 } from 'lucide-react';
 import { 
   Sidebar as ReusableSidebar, 
@@ -32,16 +32,6 @@ const navGroups = [
       { id: 'diagrams', label: 'Diagrams', icon: Image, requiredPermission: null },
       { id: 'fresher-resources', label: 'Fresher Resources', icon: GraduationCap, requiredPermission: 'fresher-resources' },
       { id: 'faculty-directories', label: 'Faculty Directories', icon: Building2, requiredPermission: 'faculty-directories' },
-    ]
-  },
-  {
-    label: 'GoRoBo Store',
-    items: [
-      { id: 'gorobo-analytics', label: 'Store Overview', icon: BarChart3, requiredPermission: 'gorobo' },
-      { id: 'gorobo-inventory', label: 'Inventory & Stock', icon: Boxes, requiredPermission: 'gorobo' },
-      { id: 'gorobo-orders', label: 'Orders & Quoter', icon: Receipt, requiredPermission: 'gorobo' },
-      { id: 'gorobo-bundles', label: 'Project Kits', icon: Sparkles, requiredPermission: 'gorobo' },
-      { id: 'gorobo-wallet', label: 'Amaze Wallet', icon: Wallet, requiredPermission: 'gorobo' },
     ]
   },
   {
@@ -184,7 +174,7 @@ export default function AdminLayout({ children, activeTab, setActiveTab, activeS
               <SidebarGroupLabel>{group.label}</SidebarGroupLabel>
               {group.items.map((item) => {
                 const Icon = item.icon;
-                const isActive = activeTab === item.id || (item.id === 'gorobo-inventory' && activeTab === 'gorobo');
+                const isActive = activeTab === item.id;
                 return (
                   <div key={item.id} className="w-full">
                     <button
@@ -285,7 +275,7 @@ export default function AdminLayout({ children, activeTab, setActiveTab, activeS
       <div className="md:hidden fixed bottom-4 left-4 right-4 z-50 h-14 bg-card/85 backdrop-blur-2xl border border-border/60 shadow-xl rounded-2xl flex items-center justify-around px-2">
         {mobileNavItems.map((item) => {
           const Icon = item.icon;
-          const isActive = activeTab === item.id || (item.id === 'gorobo-inventory' && activeTab === 'gorobo');
+          const isActive = activeTab === item.id;
           return (
             <button
               key={item.id}
@@ -319,7 +309,7 @@ export default function AdminLayout({ children, activeTab, setActiveTab, activeS
                 <div className="grid grid-cols-2 gap-2.5">
                   {group.items.map((item) => {
                     const Icon = item.icon;
-                    const isActive = activeTab === item.id || (item.id === 'gorobo-inventory' && activeTab === 'gorobo');
+                    const isActive = activeTab === item.id;
                     return (
                       <button
                         key={item.id}

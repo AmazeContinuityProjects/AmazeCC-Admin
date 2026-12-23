@@ -33,20 +33,6 @@ Start at the imports, then locate `useState` declarations, request functions, ef
 
 These screens often combine an initial list request with detail requests after selection. Check whether a handler updates local state optimistically or waits for the server response; that distinction controls what the operator sees after a failed request. The [question bank and OCR guide](/03-admin-workspaces/question-bank-and-ocr) explains the broader workflow.
 
-## Store and billing
-
-| Source file | What it owns |
-|---|---|
-| `src/components/custom/admin/gorobo/GoRoboAdmin.tsx` | Store tab shell and initial sub-tab selection. |
-| `src/components/custom/admin/gorobo/GoRoboAnalytics.tsx` | Store metrics and analytics views. |
-| `src/components/custom/admin/gorobo/GoRoboInventory.tsx` | Inventory, stock adjustments, and product operations. |
-| `src/components/custom/admin/gorobo/GoRoboBillProcessor.tsx` | Order/billing workflow. This is one of the largest modules; trace each action handler and its API helper call separately. |
-| `src/components/custom/admin/gorobo/GoRoboBundles.tsx` | Bundle/project-kit management. |
-| `src/components/custom/admin/gorobo/AmazeWallet.tsx` | Wallet operations and balance-related views. |
-| `src/components/custom/admin/gorobo/gorobo-api.ts` | Store API base, typed payloads, query-string construction, response handling, and exported request functions. |
-
-The GoRobo code uses shared API wrappers and formatting helpers. Read `gorobo-api.ts` before following a screen request; it can translate UI options into URLs and normalize responses. Continue with the [GoRobo feature guide](/03-admin-workspaces/gorobo-store).
-
 ## Operations and user management
 
 | Source file | What it owns |

@@ -39,6 +39,6 @@ for exact route semantics before changing forms or status labels.
 
 ## Where to next
 
-- [GoRobo Store](./gorobo-store.md)
+- [System tools](./system-tools.md)
 - [API client and data loading](../02-frontend-architecture/api-client-and-data-loading.md)
 - [QBank API reference](https://docs.amazecc.com/amazecc-api/03-api-reference/qbank/)
