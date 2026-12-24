@@ -17,7 +17,6 @@ import {
   Badge 
 } from '@/components/custom/admin/AdminUI';
 import { ThemeSwitcher } from '@/components/custom/ThemeSwitcher';
-import IntroSongManager from '@/components/custom/admin/IntroSongManager';
 
 export default function SettingsTab() {
   const [modelType, setModelType] = useState('qwen2.5vl:3b');
@@ -363,8 +362,6 @@ export default function SettingsTab() {
           </div>
         </div>
       </Card>
-
-      <IntroSongManager />
     </div>
   );
 }

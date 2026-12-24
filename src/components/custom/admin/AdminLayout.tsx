@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { 
   RefreshCcw, User, Users, LayoutGrid, MessageSquare, Bus, ShieldCheck, LogOut, 
   Menu, BarChart3, ChevronDown, FileText, Database, History, 
-  Image, Settings, GraduationCap, Building2,
+  Image, Settings, GraduationCap, Building2, Music,
   Search, Command as CommandIcon, Plus, Bell
 } from 'lucide-react';
 import { 
@@ -43,6 +43,7 @@ const navGroups = [
       { id: 'push', label: 'Push Broadcast', icon: ShieldCheck, requiredPermission: null },
       { id: 'users', label: 'Users', icon: Users, requiredPermission: 'users' },
       { id: 'clubs', label: 'Clubs & Chapters', icon: Building2, requiredPermission: null },
+      { id: 'intro-song', label: 'Intro Song', icon: Music, requiredPermission: null },
       { id: 'settings', label: 'Settings', icon: Settings, requiredPermission: null },
     ]
   }

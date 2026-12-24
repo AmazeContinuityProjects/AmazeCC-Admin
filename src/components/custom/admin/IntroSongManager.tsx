@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import { Music, Plus, Save, Trash2, RefreshCcw } from "lucide-react";
 import { apiFetch } from "@/lib/api";
-import { Card, Button, Input, Textarea, Switch, Badge, Alert } from "@/components/custom/admin/AdminUI";
+import { Card, Button, Input, Textarea, Switch, Badge, Alert, SectionHeader } from "@/components/custom/admin/AdminUI";
 
 type IntroSongRule = {
   id: string;
@@ -103,10 +103,17 @@ export default function IntroSongManager() {
   };
 
   return (
-    <Card className="p-5 space-y-4 md:col-span-2">
+    <div className="space-y-6 animate-fadeIn">
+      <SectionHeader
+        title="Intro Song Deployment"
+        description="Choose which intro song plays for which students. The first matching enabled song wins, matched by register number or application number."
+        breadcrumbs={[{ label: 'Admin', href: '#' }, { label: 'System', href: '#' }, { label: 'Intro Song', active: true }]}
+      />
+
+      <Card className="p-5 space-y-4">
       <div className="flex items-center justify-between gap-3">
         <h4 className="text-sm font-bold text-foreground flex items-center gap-2">
-          <Music className="w-4 h-4 text-primary" /> Intro Song Deployment
+          <Music className="w-4 h-4 text-primary" /> Song Rules
         </h4>
         <div className="flex items-center gap-2">
           <Badge variant={config.enabled ? "success" : "warning"} size="sm">{config.enabled ? "Enabled" : "Disabled"}</Badge>
@@ -178,6 +185,7 @@ export default function IntroSongManager() {
           <Save className="w-4 h-4 mr-1" /> {saving ? "Saving..." : "Save intro song config"}
         </Button>
       </div>
-    </Card>
+      </Card>
+    </div>
   );
 }
