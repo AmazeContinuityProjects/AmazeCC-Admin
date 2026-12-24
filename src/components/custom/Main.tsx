@@ -18,13 +18,14 @@ const DiagramsManager = dynamic(() => import('@/components/custom/admin/Diagrams
 const StorageManager = dynamic(() => import('@/components/custom/admin/StorageManager'), { ssr: false });
 const AuditLogsManager = dynamic(() => import('@/components/custom/admin/AuditLogsManager'), { ssr: false });
 const SettingsTab = dynamic(() => import('@/components/custom/admin/SettingsTab'), { ssr: false });
+const IntroSongManager = dynamic(() => import('@/components/custom/admin/IntroSongManager'), { ssr: false });
 const FresherResourcesTab = dynamic(() => import('@/components/custom/admin/FresherResourcesTab'), { ssr: false });
 const FacultyDirectoriesTab = dynamic(() => import('@/components/custom/admin/FacultyDirectoriesTab'), { ssr: false });
 const ClubsManagementTab = dynamic(() => import('@/components/custom/admin/ClubsManagementTab'), { ssr: false });
 const CabShareAdminTab = dynamic(() => import('@/components/custom/admin/CabShareAdminTab'), { ssr: false });
 const TransportManager = dynamic(() => import('@/components/custom/admin/TransportManager'), { ssr: false });
 
-const ALL_SECTIONS = ["dashboard","qbank","buses","transport","clubs","cabshare","fresher-resources","faculty-directories","push","settings","storage","users","ocr","migrate","audit-logs"];
+const ALL_SECTIONS = ["dashboard","qbank","buses","transport","clubs","cabshare","fresher-resources","faculty-directories","push","intro-song","settings","storage","users","ocr","migrate","audit-logs"];
 
 export default function LoginPage() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -186,6 +187,9 @@ export default function LoginPage() {
   )}
   {activeTab === 'users' && (
   <AdminUsersTab currentUserRole={userRole} />
+  )}
+  {activeTab === 'intro-song' && (
+  <IntroSongManager />
   )}
   {activeTab === 'settings' && (
   <SettingsTab />

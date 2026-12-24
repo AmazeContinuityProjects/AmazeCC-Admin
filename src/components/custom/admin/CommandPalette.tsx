@@ -22,6 +22,7 @@ import {
   Settings, 
   GraduationCap, 
   Building2, 
+  Music,
   History, 
   Upload, 
   SunMoon, 
@@ -208,6 +209,13 @@ export default function CommandPalette({
           >
             <Users className="w-4 h-4 text-muted-foreground" />
             <span className="font-medium flex-1">User & Role Management</span>
+          </CommandItem>
+          <CommandItem
+            onSelect={() => handleSelect(() => setActiveTab('intro-song'))}
+            className="flex items-center gap-2.5 px-3 py-2 text-sm rounded-xl cursor-pointer hover:bg-primary/10 hover:text-primary transition-colors aria-selected:bg-primary/15 aria-selected:text-primary"
+          >
+            <Music className="w-4 h-4 text-muted-foreground" />
+            <span className="font-medium flex-1">Intro Song Deployment</span>
           </CommandItem>
           <CommandItem
             onSelect={() => handleSelect(() => setActiveTab('settings'))}
